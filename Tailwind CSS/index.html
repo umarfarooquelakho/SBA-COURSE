@@ -1,0 +1,527 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LearnHub - Online Learning</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="bg-gray-900 text-white px-8 py-5">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+        <h1 class="text-2xl font-bold text-blue-400">
+            LearnHub
+        </h1>
+
+        <div class="hidden md:flex gap-8">
+
+            <a href="#home" class="hover:text-blue-400">Home</a>
+
+            <a href="#courses" class="hover:text-blue-400">Courses</a>
+
+            <a href="#pricing" class="hover:text-blue-400">Pricing</a>
+
+            <a href="#contact" class="hover:text-blue-400">Contact</a>
+
+        </div>
+
+        <button onclick="openModal()"
+                class="bg-blue-600 px-5 py-2 rounded-lg hover:bg-blue-800">
+            Join Now
+        </button>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section id="home" class="bg-blue-50 py-24 text-center px-6">
+
+    <div class="max-w-3xl mx-auto">
+
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900">
+
+            Learn New Skills.
+            <span class="text-blue-600">Build Your Future.</span>
+
+        </h1>
+
+        <p class="text-gray-600 text-lg mt-6">
+
+            Learn programming, web development, and modern
+            technologies with professional courses.
+
+        </p>
+
+        <div class="mt-8">
+
+            <a href="#courses"
+               class="bg-blue-600 text-white px-8 py-3 rounded-lg
+                      hover:bg-blue-800">
+
+                Explore Courses
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COURSES / CARDS ================= -->
+
+<section id="courses" class="py-20 px-6">
+
+    <h2 class="text-3xl font-bold text-center mb-12">
+
+        Our Popular Courses
+
+    </h2>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+
+        <!-- Card 1 -->
+
+        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl">
+
+            <div class="bg-blue-100 text-blue-600 p-5 rounded-lg text-center text-4xl">
+                💻
+            </div>
+
+            <h3 class="text-xl font-bold mt-5">
+                Web Development
+            </h3>
+
+            <p class="text-gray-600 mt-3">
+                Learn HTML, CSS, JavaScript, React and build
+                modern websites.
+            </p>
+
+            <button class="mt-5 bg-blue-600 text-white px-5 py-2 rounded-lg">
+                Learn More
+            </button>
+
+        </div>
+
+
+        <!-- Card 2 -->
+
+        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl">
+
+            <div class="bg-green-100 text-green-600 p-5 rounded-lg text-center text-4xl">
+                📱
+            </div>
+
+            <h3 class="text-xl font-bold mt-5">
+                App Development
+            </h3>
+
+            <p class="text-gray-600 mt-3">
+                Learn Flutter and create beautiful Android
+                and iOS applications.
+            </p>
+
+            <button class="mt-5 bg-blue-600 text-white px-5 py-2 rounded-lg">
+                Learn More
+            </button>
+
+        </div>
+
+
+        <!-- Card 3 -->
+
+        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl">
+
+            <div class="bg-purple-100 text-purple-600 p-5 rounded-lg text-center text-4xl">
+                🤖
+            </div>
+
+            <h3 class="text-xl font-bold mt-5">
+                Artificial Intelligence
+            </h3>
+
+            <p class="text-gray-600 mt-3">
+                Explore Python, Machine Learning and
+                Artificial Intelligence.
+            </p>
+
+            <button class="mt-5 bg-blue-600 text-white px-5 py-2 rounded-lg">
+                Learn More
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRICING TABLE ================= -->
+
+<section id="pricing" class="bg-gray-100 py-20 px-6">
+
+    <h2 class="text-3xl font-bold text-center mb-12">
+
+        Choose Your Plan
+
+    </h2>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+
+        <!-- Basic -->
+
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+
+            <h3 class="text-2xl font-bold">Basic</h3>
+
+            <h2 class="text-4xl font-bold mt-5">$10</h2>
+
+            <p class="text-gray-500">Per Month</p>
+
+            <ul class="mt-6 space-y-3">
+
+                <li>✓ 2 Courses</li>
+                <li>✓ Basic Support</li>
+                <li>✓ Certificate</li>
+
+            </ul>
+
+            <button onclick="openModal()"
+                    class="mt-8 w-full bg-gray-900 text-white py-3 rounded-lg">
+
+                Choose Plan
+
+            </button>
+
+        </div>
+
+
+        <!-- Pro -->
+
+        <div class="bg-blue-600 text-white p-8 rounded-xl shadow-xl">
+
+            <span class="bg-yellow-400 text-black px-3 py-1 rounded-full text-sm">
+                Popular
+            </span>
+
+            <h3 class="text-2xl font-bold mt-4">Professional</h3>
+
+            <h2 class="text-4xl font-bold mt-5">$25</h2>
+
+            <p>Per Month</p>
+
+            <ul class="mt-6 space-y-3">
+
+                <li>✓ 10 Courses</li>
+                <li>✓ Priority Support</li>
+                <li>✓ Certificates</li>
+
+            </ul>
+
+            <button onclick="openModal()"
+                    class="mt-8 w-full bg-white text-blue-600 py-3 rounded-lg">
+
+                Choose Plan
+
+            </button>
+
+        </div>
+
+
+        <!-- Premium -->
+
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+
+            <h3 class="text-2xl font-bold">Premium</h3>
+
+            <h2 class="text-4xl font-bold mt-5">$50</h2>
+
+            <p class="text-gray-500">Per Month</p>
+
+            <ul class="mt-6 space-y-3">
+
+                <li>✓ Unlimited Courses</li>
+                <li>✓ 24/7 Support</li>
+                <li>✓ Premium Certificates</li>
+
+            </ul>
+
+            <button onclick="openModal()"
+                    class="mt-8 w-full bg-gray-900 text-white py-3 rounded-lg">
+
+                Choose Plan
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REGISTRATION FORM ================= -->
+
+<section class="py-20 px-6">
+
+    <h2 class="text-3xl font-bold text-center mb-10">
+
+        Student Registration
+
+    </h2>
+
+    <form class="max-w-xl mx-auto bg-white p-8 rounded-xl shadow-lg space-y-5"
+          onsubmit="registerStudent(event)">
+
+        <div>
+
+            <label class="block font-medium mb-2">Full Name</label>
+
+            <input type="text"
+                   placeholder="Enter your name"
+                   required
+                   class="w-full border p-3 rounded-lg focus:ring-2 focus:ring-blue-500">
+
+        </div>
+
+
+        <div>
+
+            <label class="block font-medium mb-2">Email Address</label>
+
+            <input type="email"
+                   placeholder="Enter your email"
+                   required
+                   class="w-full border p-3 rounded-lg focus:ring-2 focus:ring-blue-500">
+
+        </div>
+
+
+        <div>
+
+            <label class="block font-medium mb-2">Password</label>
+
+            <input type="password"
+                   placeholder="Enter password"
+                   minlength="8"
+                   required
+                   class="w-full border p-3 rounded-lg focus:ring-2 focus:ring-blue-500">
+
+        </div>
+
+
+        <div>
+
+            <label class="block font-medium mb-2">Select Course</label>
+
+            <select required
+                    class="w-full border p-3 rounded-lg">
+
+                <option value="">Choose a course</option>
+                <option>Web Development</option>
+                <option>App Development</option>
+                <option>Artificial Intelligence</option>
+
+            </select>
+
+        </div>
+
+
+        <div>
+
+            <label class="block font-medium mb-2">Gender</label>
+
+            <label class="mr-4">
+                <input type="radio" name="gender" value="Male" required>
+                Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Female">
+                Female
+            </label>
+
+        </div>
+
+
+        <div>
+
+            <label class="flex gap-2 items-center">
+
+                <input type="checkbox" required>
+
+                I agree to the terms and conditions.
+
+            </label>
+
+        </div>
+
+
+        <button type="submit"
+                class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-800">
+
+            Register Now
+
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- ================= MODAL ================= -->
+
+<div id="modal"
+     class="hidden fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
+
+    <div class="bg-white max-w-md w-full p-8 rounded-xl shadow-2xl">
+
+        <div class="flex justify-between items-center">
+
+            <h2 class="text-2xl font-bold">
+                Welcome to LearnHub!
+            </h2>
+
+            <button onclick="closeModal()"
+                    class="text-2xl text-gray-500 hover:text-red-600">
+                &times;
+            </button>
+
+        </div>
+
+        <p class="text-gray-600 mt-4">
+
+            Start your learning journey today.
+            Register now and explore our courses.
+
+        </p>
+
+        <button onclick="closeModal()"
+                class="mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg">
+
+            Close
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contact" class="bg-gray-900 text-white py-12 px-6">
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div>
+
+            <h2 class="text-2xl font-bold text-blue-400">
+                LearnHub
+            </h2>
+
+            <p class="text-gray-400 mt-3">
+                Learn skills. Build projects. Create your future.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3 class="font-bold text-lg mb-3">
+                Quick Links
+            </h3>
+
+            <ul class="space-y-2 text-gray-400">
+
+                <li><a href="#home" class="hover:text-white">Home</a></li>
+                <li><a href="#courses" class="hover:text-white">Courses</a></li>
+                <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
+
+            </ul>
+
+        </div>
+
+
+        <div>
+
+            <h3 class="font-bold text-lg mb-3">
+                Contact Us
+            </h3>
+
+            <p class="text-gray-400">
+                Email: info@learnhub.com
+            </p>
+
+            <p class="text-gray-400">
+                Phone: +92 300 1234567
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="text-center border-t border-gray-700 mt-10 pt-6 text-gray-400">
+
+        © 2026 LearnHub. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+    // Open Modal
+    function openModal() {
+
+        document.getElementById("modal")
+                .classList.remove("hidden");
+
+    }
+
+
+    // Close Modal
+    function closeModal() {
+
+        document.getElementById("modal")
+                .classList.add("hidden");
+
+    }
+
+
+    // Registration Form
+    function registerStudent(event) {
+
+        event.preventDefault();
+
+        alert("Registration submitted successfully!");
+
+        event.target.reset();
+
+    }
+
+</script>
+
+</body>
+</html>
